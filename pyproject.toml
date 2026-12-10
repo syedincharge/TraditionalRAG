@@ -1,0 +1,39 @@
+[project]
+name = "traditionalrag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "syedincharge", email = "rizvisyeba@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
+    "grandalf>=0.8",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.1",
+    "langchain-groq>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.25",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "pypdf>=7.2.0",
+    "pyppeteer>=0.0.25",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.3.0",
+    "tqdm>=4.70.1",
+    "typedict>=0.1.0",
+    "typing-extensions>=4.16.0",
+]
+
+[project.scripts]
+traditionalrag = "traditionalrag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
